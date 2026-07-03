@@ -1,0 +1,20 @@
+.MENU{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fefefe;
+    padding: 20px;
+}
+
+nav{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    color: rgb(137, 133, 133);
+}
+
+.Idiomas{
+    color: rgb(150, 144, 144);
+    text-decoration: none;
+    margin: 10px;
+}

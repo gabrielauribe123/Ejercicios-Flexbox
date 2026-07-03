@@ -1,0 +1,11 @@
+.Galeria{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    grap: 20px;
+}
+
+img{
+    width: 250px;
+    border-radius: 10px;
+}

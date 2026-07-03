@@ -1,0 +1,16 @@
+.Contenedor{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caja{
+    width: 200px;
+    height: 100px;
+    border: 1px solid black;
+    background: rgb(158, 114, 141);
+    justify-content: center;
+    align-items: center;
+
+}
